@@ -1,3 +1,5 @@
+0. Ensure `spec.ts` and `typescript` exist in `devDependencies`
+
 1. Write tests in their own `.ts` modules (import from `spec.ts`)
 
 2. Create a `tsconfig.json` that includes your test modules
